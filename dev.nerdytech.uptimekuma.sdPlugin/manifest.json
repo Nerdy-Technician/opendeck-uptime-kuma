@@ -1,0 +1,71 @@
+{
+  "Name": "Uptime Kuma",
+  "Version": "0.1.0.0",
+  "Author": "Nerdy Technician",
+  "URL": "https://github.com/Nerdy-Technician/opendeck-uptime-kuma",
+  "Description": "Show Uptime Kuma monitor status on your keys. Uses a read-only API key via the /metrics endpoint.",
+  "Category": "Uptime Kuma",
+  "CategoryIcon": "icons/category",
+  "Icon": "icons/plugin",
+  "CodePath": "plugin.js",
+  "PropertyInspectorPath": "pi.html",
+  "SDKVersion": 2,
+  "Nodejs": {
+    "Version": "20"
+  },
+  "Software": {
+    "MinimumVersion": "6.4"
+  },
+  "OS": [
+    {
+      "Platform": "linux",
+      "MinimumVersion": "1"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    },
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "UUID": "dev.nerdytech.uptimekuma.monitor",
+      "Name": "Monitor",
+      "Tooltip": "Shows the status of one Uptime Kuma monitor.",
+      "Icon": "icons/action",
+      "PropertyInspectorPath": "pi.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/key",
+          "TitleAlignment": "middle",
+          "FontSize": 11,
+          "ShowTitle": true
+        }
+      ]
+    },
+    {
+      "UUID": "dev.nerdytech.uptimekuma.summary",
+      "Name": "Summary",
+      "Tooltip": "Shows how many monitors are up or down.",
+      "Icon": "icons/action",
+      "PropertyInspectorPath": "pi.html",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/key",
+          "TitleAlignment": "middle",
+          "FontSize": 11,
+          "ShowTitle": true
+        }
+      ]
+    }
+  ]
+}

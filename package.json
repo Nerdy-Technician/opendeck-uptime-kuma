@@ -1,0 +1,12 @@
+{
+  "name": "opendeck-uptime-kuma",
+  "version": "0.1.0",
+  "description": "Uptime Kuma status keys for OpenDeck / Stream Deck, using a read-only API key",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/test.js",
+    "build": "bash scripts/build.sh",
+    "icons": "python3 tools/make_icons.py"
+  }
+}
