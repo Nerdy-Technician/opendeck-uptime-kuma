@@ -1,5 +1,9 @@
 # OpenDeck Uptime Kuma
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 Show [Uptime Kuma](https://github.com/louislam/uptime-kuma) monitor status on your [OpenDeck](https://github.com/nekename/OpenDeck) (or Stream Deck) keys, using a read-only **API key**.
 
 > Early release. Tested against a mock Uptime Kuma and a mock host, so reports from real setups are welcome.
